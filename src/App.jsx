@@ -1,19 +1,32 @@
-import WelcomeMessage from "./components/WelcomeMessage.jsx";
-// TODO 1: создайте переменные studentName и courseName
-const studentName = ;
-const courseName = ;
-export default function App() {
-  return <main className="shell">
-    <p className="eyebrow">React / начало</p>
-    {/* TODO 2: измените заголовок */}
-    <h1></h1>
-    <p className="lead">Меня зовут {studentName}. Я изучаю {courseName}.</p>
-    <section className="panel">
-      <h2>Изучаемые технологии</h2>
-      {/* TODO 3: добавьте список из трёх технологий */}
-      <ul><li>HTML</li></ul>
-      {/* TODO 4: завершите компонент WelcomeMessage */}
+import WelcomeMessage from './components/WelcomeMessage.jsx';
+function App() {
+  const studentName = 'Gavrilov German';
+  const courseName = '09.02.09 Веб-разработка';
+
+  return (
+    <div className="container">
+      <h1>Мой первый React-проект</h1>
+
+      <p>
+        Студент: <strong>{studentName}</strong>
+      </p>
+      <p>
+        Специальность: <strong>{courseName}</strong>
+      </p>
+
       <WelcomeMessage />
-    </section>
-  </main>;
+
+      <h2>Изучаемые технологии:</h2>
+      <ul>
+        <li>HTML и CSS</li>
+        <li>JavaScript (ES6+)</li>
+        <li>React и Vite</li>
+      </ul>
+
+      
+    </div>
+  );
 }
+
+export default App;
+
