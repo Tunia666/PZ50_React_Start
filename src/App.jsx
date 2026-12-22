@@ -1,7 +1,7 @@
 import WelcomeMessage from "./components/WelcomeMessage.jsx";
 // TODO 1: создайте переменные studentName и courseName
-const studentName = ;
-const courseName = ;
+const studentName = "Мирослав Васин";
+const courseName = "Веб-разработка";
 export default function App() {
   return <main className="shell">
     <p className="eyebrow">React / начало</p>
