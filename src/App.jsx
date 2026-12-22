@@ -6,7 +6,7 @@ export default function App() {
   return <main className="shell">
     <p className="eyebrow">React / начало</p>
     {/* TODO 2: измените заголовок */}
-    <h1>Мой первый React-проект</h1>>
+    <h1>Мой первый React-проект</h1>
     <p className="lead">Меня зовут {studentName}. Я изучаю {courseName}.</p>
     <section className="panel">
       <h2>Изучаемые технологии</h2>
