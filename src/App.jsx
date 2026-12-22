@@ -11,7 +11,7 @@ export default function App() {
     <section className="panel">
       <h2>Изучаемые технологии</h2>
       {/* TODO 3: добавьте список из трёх технологий */}
-      <ul><li>HTML</li></ul>
+      <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
       {/* TODO 4: завершите компонент WelcomeMessage */}
       <WelcomeMessage />
     </section>
